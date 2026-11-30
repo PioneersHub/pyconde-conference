@@ -51,8 +51,8 @@ event:
   call_for_volunteers_close: "07.02.2026"
   apply_url_volunteers: "/to-be-announced/"
   # tickets
-  ticket_sales_open: "19.11.2025"
-  ticket_sales_late_bird: "11.02.2026"
+  ticket_sales_open: "21.10.2026"
+  ticket_sales_late_bird: "10.02.2027"
 
   # Code of Conduct Team
   coc_email: coc-reports@pycon.de
